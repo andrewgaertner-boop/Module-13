@@ -85,14 +85,14 @@ docker compose up --build
 
 Update this after your first green CI push:
 
-**https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/module13-fastapi**
+**https://hub.docker.com/r/andrewgaertner/module13-fastapi**
 
 ```bash
-docker pull YOUR_DOCKERHUB_USERNAME/module13-fastapi:latest
+docker pull andrewgaertner/module13-fastapi:latest
 docker run --rm -p 8000:8000 \
   -e DATABASE_URL=sqlite:///./app.db \
   -e SECRET_KEY=local-run-secret \
-  YOUR_DOCKERHUB_USERNAME/module13-fastapi:latest
+  andrewgaertner/module13-fastapi:latest
 ```
 
 ## CI secrets
